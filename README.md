@@ -4,7 +4,7 @@
 
 Use [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) in Next.js App Router.
 
-[**Demo**](https://next-view-transitions-react-19.vercel.app).
+[**Demo**](https://next-view-transitions.vercel.app).
 
 ## Disclaimer
 
