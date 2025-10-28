@@ -1,10 +1,10 @@
 # next-view-transitions-react-19
 
-> this package fork of https://www.npmjs.com/package/next-view-transitions bcz i want to support react 19
+> this package fork of https://www.npmjs.com/package/next-view-transitions-react-19 bcz i want to support react 19
 
 Use [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) in Next.js App Router.
 
-[**Demo**](https://next-view-transitions.vercel.app).
+[**Demo**](https://next-view-transitions-react-19.vercel.app).
 
 ## Disclaimer
 
@@ -12,10 +12,10 @@ This library is aimed at basic use cases of View Transitions and Next.js App Rou
 
 ## Installation
 
-Use your favorite package manager to install the `next-view-transitions` package. For example:
+Use your favorite package manager to install the `next-view-transitions-react-19` package. For example:
 
 ```bash
-pnpm install next-view-transitions
+pnpm install next-view-transitions-react-19
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ pnpm install next-view-transitions
 Wrap your content with the `<ViewTransitions>` component inside the layout file:
 
 ```jsx
-import { ViewTransitions } from "next-view-transitions";
+import { ViewTransitions } from "next-view-transitions-react-19";
 
 export default function Layout({ children }) {
   return (
@@ -39,7 +39,7 @@ export default function Layout({ children }) {
 Then, use the `<Link>` component for links that need to trigger a view transition:
 
 ```jsx
-import { Link } from "next-view-transitions";
+import { Link } from "next-view-transitions-react-19";
 
 export default function Component() {
   return (
@@ -53,7 +53,7 @@ export default function Component() {
 Or use the `useTransitionRouter` hook for programmatic navigation:
 
 ```jsx
-import { useTransitionRouter } from "next-view-transitions";
+import { useTransitionRouter } from "next-view-transitions-react-19";
 
 export default function Component() {
   const router = useTransitionRouter();
