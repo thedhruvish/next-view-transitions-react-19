@@ -1,6 +1,6 @@
 {
   "name": "next-view-transitions-react-19",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "type": "module",
   "description": "View Transitions API for Next.js App Router",
   "main": "./dist/index.js",
