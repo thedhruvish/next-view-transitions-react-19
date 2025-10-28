@@ -1,6 +1,6 @@
 # next-view-transitions-react-19
 
-> this package fork of https://www.npmjs.com/package/next-view-transitions-react-19 bcz i want to support react 19
+> this package fork of https://www.npmjs.com/package/next-view-transitionsbcz i want to support react 19
 
 Use [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) in Next.js App Router.
 

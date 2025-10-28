@@ -26,7 +26,7 @@
     "email": "g@shud.in",
     "url": "https://shud.in"
   },
-  "homepage": "https://next-view-transitions-react-19.vercel.app",
+  "homepage": "https://next-view-transitions.vercel.app",
   "license": "MIT",
   "devDependencies": {
     "@types/react": "^18.2.78",
